@@ -1,11 +1,19 @@
 [xhttpcache]
+#redis 监听地址
 redis_ip=0.0.0.0
+#redis 监听端口
 redis_port=7379
+#redis 认证密码
 redis_pass=admin
+#xhttpcache日志路径
 log_filename=xhttpcache.log
+#xhttpcache日志文件大小
 log_filesize=1073741824  #1024*1024*1024
+#xhttpcache日志级别
 log_level=DEBUG
+#是否开启daemonize 0不开启 1开启
 daemonize=0
+#是否开启guard     0不开启 1开启
 guard=0
 debug=0
 
